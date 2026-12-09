@@ -4,8 +4,6 @@ a {
 
 }
 
-p {}
-
 .outer-content {
   padding-top: 57px;
   padding-left: 80px;
@@ -17,6 +15,9 @@ p {}
   padding: 20px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+  column-gap: 20px;
+  row-gap: 30px;
 }
 
 .channel-info-area {
@@ -27,8 +28,10 @@ p {}
 
 .thumbnail-area img {
   width: 100%;
-  margin-bottom: 5px;
+  margin-bottom: 10px;
   border-radius: 10px;
+  height: 190px;
+  object-fit: cover;
 }
 
 .video-item {
@@ -38,15 +41,15 @@ p {}
 }
 
 .channel-img-area img {
-  height: 46px;
+  height: 40px;
   border-radius: 50px;
-  margin-right: 5px;
+  margin-right: 10px;
 
 }
 
 .title p {
   margin-bottom: 10px;
-  margin-top: 10px;
+
   font-weight: 700;
   font-size: 14px;
 }
