@@ -1,0 +1,30 @@
+.outer-content {
+  padding-top: 57px;
+  padding-left: 80px;
+}
+
+.inner-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+}
+
+.channel-info-area {
+  display: flex;
+  flex-direction: row;
+}
+
+.thumbnail-area img {
+  width: 200px;
+}
+
+.video-item {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+.channel-img-area img {
+  height: 46px;
+  border-radius: 50px;
+}
